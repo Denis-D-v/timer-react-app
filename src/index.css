@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+  color-scheme: dark;
+  --bg: #20232a;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+/* небольшие «ключевые» анимации (можете удалить/редактировать) */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fadeIn {
+  animation: fadeIn 360ms ease-out both;
+}
+
+input[type='number'] {
+  /* Принудительное центрирование текста в поле ввода */
+  text-align: center !important;
+  /* Скрываем встроенные стрелки (spin buttons) в Firefox */
+  -moz-appearance: textfield;
+}
+
+/* Скрываем встроенные стрелки (spin buttons) в Chrome, Safari и Edge */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

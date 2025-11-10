@@ -1,0 +1,5 @@
+{
+  "appId": "com.local.timerapp",
+  "appName": "MyTimerApp",
+  "webDir": "dist"
+}
